@@ -1,8 +1,12 @@
 // ==UserScript==
 // @name         B站评论区右侧常驻面板（只读）
 // @namespace    workbuddy.bili.comment.sidepanel
-// @version      0.3.1
-// @description  B 站视频页多放一列评论区，有两种摆法：夹在视频和右栏中间，或者放进右栏弹幕列表下面（能展开收起）。支持最热/最新排序、翻页、展开楼中楼、点图片在页内看大图，自动适配深色模式。
+// @version      0.3.2
+// @description  B 站视频页多放一列评论区：夹在视频和右栏中间，或放进右栏弹幕列表下面（可展开收起）。支持最热/最新、翻页、楼中楼、页内看大图、深色模式。
+// @author       LittleJY
+// @license      MIT
+// @homepageURL  https://github.com/Little-1999/bilibili-comment-sidepanel
+// @supportURL   https://github.com/Little-1999/bilibili-comment-sidepanel/issues
 // @match        https://www.bilibili.com/video/*
 // @run-at       document-idle
 // @grant        none
@@ -31,7 +35,7 @@
   var LS_STYLE = 'bw_comment_panel_style';
   var STYLE_ID = 'bw-comment-panel-style';
   var PANEL_ID = 'bw-comment-panel';
-  var SCRIPT_VER = '0.3.1';
+  var SCRIPT_VER = '0.3.2';
   var MODE_GAP = 30; // 三栏模式下，视频栏 / 评论列 / 侧栏之间的间距
   var S2_HEADER_H = 44; // 样式 2 收起后的高度：与 B 站弹幕列表收起态（#danmukuBox 高 44px）一致
   var S2_GAP = 20; // 样式 2 面板与上方弹幕列表 / 下方合集列表的垂直间距（B 站右栏卡片间距 20px）
