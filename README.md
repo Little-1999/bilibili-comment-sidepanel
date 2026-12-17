@@ -88,10 +88,15 @@ B 站切换到深色模式时，面板会自动跟随变暗。
 - 脚本只在你的浏览器内运行，使用你本机的 B 站登录状态请求 B 站评论接口，不经过任何第三方服务器。
 - 仅在浏览器 localStorage 中保存两项设置：`bw_comment_panel_collapsed`（是否收起）、`bw_comment_panel_style`（样式 1 或 2）；不收集、不上报任何数据。
 
+## 开源协议
+
+本项目采用 [MIT](LICENSE) 协议，版权归 LittleJY 所有。可以自由使用、修改和分发，保留版权声明即可。
+
 ## 文件
 
 ```
 bilibili-comment-sidepanel.user.js   油猴脚本，单文件、无外部依赖
 docs/screenshots/                    文档中使用的截图
 README.md
+LICENSE                              MIT 协议全文
 ```
