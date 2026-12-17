@@ -60,7 +60,8 @@ B 站切换到深色模式时，面板会自动跟随变暗。
 
 1. 先安装**篡改猴（Tampermonkey）**扩展，Edge 和 Chrome 的扩展商店均可获取。
 2. 选一种方式安装脚本：
-   - **直接安装**：打开安装链接，篡改猴弹出安装页面后点「安装」即可。
+   - **从 Greasy Fork 安装（推荐）**：[greasyfork.org/zh-CN/scripts/611458](https://greasyfork.org/zh-CN/scripts/611458)，点「安装此脚本」，篡改猴弹出安装页后点「安装」。Greasy Fork 上的版本会定期从 GitHub 同步更新。
+   - **从 GitHub 安装**：打开安装链接，篡改猴弹出安装页面后点「安装」即可。
      `https://raw.githubusercontent.com/Little-1999/bilibili-comment-sidepanel/main/bilibili-comment-sidepanel.user.js`
    - **手动粘贴**：点篡改猴图标 →「添加新脚本」，将 `bilibili-comment-sidepanel.user.js` 的全部内容粘贴进去，按 Ctrl+S 保存。
 3. 打开一个普通 B 站视频页（地址形如 `https://www.bilibili.com/video/BV...`），视频右侧即会出现评论面板，默认使用样式 1。
